@@ -13,5 +13,5 @@
 
 - [About Optimization](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/About-Optimization) ✔
 - [Sass](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Sass) ✔
-- [About-Optimization](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/About-Optimization) ✔
+- [Fonts-Optimization](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Fonts-Optimization) ✔
 - [Compression](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Compression) ✔

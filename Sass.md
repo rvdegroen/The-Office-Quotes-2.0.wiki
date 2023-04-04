@@ -31,13 +31,27 @@ In order for Sass to be read, these files first need be to compiled into CSS fil
 
 On the [documentation](https://sass-lang.com/guide) it is stated that "you can watch and output to directories by using folder paths as your input and output, and separating them with a colon. In this example: `sass --watch app/sass:public/stylesheets`. Sass would watch all files in the app/sass folder for changes, and compile CSS to the public/stylesheets folder."
 
-You can also download the "Live Sass Compiler" as extension, you don't have to use the CLI. Just make sure you have this enabled. You can check this by looking at the bottom of your screen in your code editor where it will say "Watch Sass", this means the extension is disabled OR "Watching", this means the extension is enabled. 
+You can also download the "Live Sass Compiler" as extension, you don't have to use the CLI. Just make sure you have this enabled. You can check this by looking at the bottom of your screen in your code editor where it will say "Watch Sass", this means the extension is disabled OR "Watching", this means the extension is enabled.
 
 ### Compressing
 
-To compress your Sass files, you can use the following line in your terminal: 
+To compress your Sass files, you can use the following line in your terminal:
 
 `sass --watch --style=compressed public/style/style.scss:public/style/style.css`
+
+Since I'm using the extension "Live Sass Compiler", I changed the settings from "format":"expanded" to "format":"compressed" so it will compress my css. In my screenshots you can see where I changed this in the settings.
+
+[[/images/sass1.png]]
+
+[[/images/sass2.png]]
+
+This is how my css looks before compression (after compiling my sass):
+
+[[/images/sass3.png]]
+
+This is how my css looks like after compression:
+
+[[/images/sass4.png]]
 
 ## Variables
 

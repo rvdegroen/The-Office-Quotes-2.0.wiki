@@ -1,9 +1,16 @@
-## Libraries
+## Application
 
-- [Templating engine](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/templating)
-- [Sass](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Sass) ✔✔
+- [Concept](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Concept)
 
-## API
+## Code
 
-- quotes api
-- cache
+- [Express](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Express)
+- [Routing](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Routing)
+- [Templating Engine](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Templating-Engine)
+- [Service Worker](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Service-Worker)
+
+## Optimization
+
+- [About Optimization](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/About-Optimization)
+- [Compression](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Compression)
+- [Sass](https://github.com/rvdegroen/The-Office-Quotes-2.0/wiki/Sass)
